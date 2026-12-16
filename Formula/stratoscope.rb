@@ -2,28 +2,28 @@
 class Stratoscope < Formula
   desc "Desktop debugger for Google Cloud: Pub/Sub, Storage, Logs, Traces and more"
   homepage "https://github.com/boolangery/homebrew-tap"
-  version "0.1.1"
+  version "0.1.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/boolangery/homebrew-tap/releases/download/stratoscope-v0.1.1/stratoscope_0.1.1_darwin_arm64.tar.gz"
-      sha256 "17b2c34fd13eb0decfc7089755e8cb986e442555ecaa60b70d4d0f013d7e8bc3"
+      url "https://github.com/boolangery/homebrew-tap/releases/download/stratoscope-v0.1.2/stratoscope_0.1.2_darwin_arm64.tar.gz"
+      sha256 "65cbf49560257692feb188280ce763d2a77cf64a623ba24de804a0545e517994"
     end
     on_intel do
-      url "https://github.com/boolangery/homebrew-tap/releases/download/stratoscope-v0.1.1/stratoscope_0.1.1_darwin_amd64.tar.gz"
-      sha256 "7556dc7ff842a69e165fd53be3ac3e1ca13494fc9a74006ac044c8974c691c17"
+      url "https://github.com/boolangery/homebrew-tap/releases/download/stratoscope-v0.1.2/stratoscope_0.1.2_darwin_amd64.tar.gz"
+      sha256 "ad900dd3255116ca350c7489cdb926e392e227ab1fa556544abfa8a093d94f1e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/boolangery/homebrew-tap/releases/download/stratoscope-v0.1.1/stratoscope_0.1.1_linux_arm64.tar.gz"
-      sha256 "1cdddebe95054a5740f83b7632f429632ece78e5e6f372b8bb278563b2e04eb0"
+      url "https://github.com/boolangery/homebrew-tap/releases/download/stratoscope-v0.1.2/stratoscope_0.1.2_linux_arm64.tar.gz"
+      sha256 "9dcd62ac84732982cffa861806e29aab02ed5d7e98bf0a9fecb03a21f090ff84"
     end
     on_intel do
-      url "https://github.com/boolangery/homebrew-tap/releases/download/stratoscope-v0.1.1/stratoscope_0.1.1_linux_amd64.tar.gz"
-      sha256 "2f6d3331f85f52512693930f3de9d5cb7c90d439c3a67d7c9622332124bde8bb"
+      url "https://github.com/boolangery/homebrew-tap/releases/download/stratoscope-v0.1.2/stratoscope_0.1.2_linux_amd64.tar.gz"
+      sha256 "ee63440ae731ecbb11a4eb45ed228e90ca25e9aba5cbd1c408cb48e9183437a7"
     end
   end
 
