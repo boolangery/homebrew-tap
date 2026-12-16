@@ -29,6 +29,13 @@ class Stratoscope < Formula
 
   def install
     bin.install "stratoscope"
+    return unless OS.mac?
+
+    # The release binaries are not signed with an Apple Developer ID yet. Drop any download
+    # quarantine flag and re-sign ad hoc, so macOS runs the binary without the
+    # "Apple could not verify" Gatekeeper prompt.
+    quiet_system "xattr", "-d", "com.apple.quarantine", bin/"stratoscope"
+    quiet_system "codesign", "--force", "--sign", "-", bin/"stratoscope"
   end
 
   def caveats
